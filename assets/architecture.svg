@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" width="1200" height="860" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b42318"/>
+    </marker>
+    <style>
+      .t{fill:#1f2328}.m{fill:#57606a}.h{font-size:15px;font-weight:700;letter-spacing:.06em}
+      .b{font-size:14px;font-weight:600}.s{font-size:12px}.xs{font-size:11px}
+      .panel{fill:#f6f8fa;stroke:#d0d7de;stroke-width:1.2}
+      .card{fill:#ffffff;stroke:#d0d7de;stroke-width:1.2}
+      .dark{fill:#1f2328}.acc{fill:#fff5f4;stroke:#b42318;stroke-width:1.4}
+      .ln{stroke:#57606a;stroke-width:1.5;fill:none}
+      .lr{stroke:#b42318;stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+    </style>
+  </defs>
+
+  <rect width="1200" height="860" rx="16" fill="#ffffff"/>
+  <text x="40" y="46" class="t" font-size="24" font-weight="700">AnimeFilmStudio</text>
+  <text x="252" y="46" class="m" font-size="15">architecture of the implemented system</text>
+  <text x="1160" y="46" class="m xs" text-anchor="end"><tspan fill="#1a7f37">●</tspan> verified   <tspan fill="#bf8700">●</tspan> implemented   <tspan fill="#8c959f">○</tspan> planned</text>
+
+  <!-- Owner -->
+  <rect x="300" y="70" width="600" height="74" rx="10" class="dark"/>
+  <text x="600" y="98" fill="#ffffff" class="b" text-anchor="middle">OWNER · CREATIVE DIRECTOR</text>
+  <text x="600" y="122" fill="#d0d7de" class="s" text-anchor="middle">Approves concept · script · style · animatic · final cut · publishing · every paid call</text>
+
+  <!-- Agents panel -->
+  <rect x="40" y="180" width="540" height="190" rx="12" class="panel"/>
+  <text x="60" y="208" class="t h">AGENTS</text>
+  <text x="560" y="208" class="m xs" text-anchor="end">solid = in repository · dashed = external</text>
+  <rect x="60" y="222" width="240" height="60" rx="8" class="card"/>
+  <text x="76" y="246" class="t b">Claude Code</text>
+  <text x="76" y="266" class="m xs">research · planning · Spaces · verification</text>
+  <rect x="320" y="222" width="240" height="60" rx="8" class="card"/>
+  <text x="336" y="246" class="t b">OpenAI Codex</text>
+  <text x="336" y="266" class="m xs">renderer engineering · packaging · free tools</text>
+  <rect x="60" y="294" width="240" height="60" rx="8" class="card" stroke-dasharray="5 4"/>
+  <text x="76" y="318" class="t b">ChatGPT + director</text>
+  <text x="76" y="338" class="m xs">script · visual direction · prompts · review</text>
+  <rect x="320" y="294" width="240" height="60" rx="8" class="card" stroke-dasharray="5 4"/>
+  <text x="336" y="318" class="t b">Instinct · external agent</text>
+  <text x="336" y="338" class="m xs">compositing · animation · sync · final render</text>
+
+  <!-- Repo panel -->
+  <rect x="620" y="180" width="540" height="190" rx="12" class="panel"/>
+  <text x="640" y="208" class="t h">SHARED REPOSITORY · SOURCE OF TRUTH</text>
+  <rect x="640" y="222" width="240" height="60" rx="8" class="card"/>
+  <text x="656" y="246" class="t b">Operating protocol</text>
+  <text x="656" y="266" class="m xs">manual · edit and paid locks · worktrees</text>
+  <rect x="900" y="222" width="240" height="60" rx="8" class="card"/>
+  <text x="916" y="246" class="t b">Live handover</text>
+  <text x="916" y="266" class="m xs">checkpoint · next action · blockers · jobs</text>
+  <rect x="640" y="294" width="240" height="60" rx="8" class="card"/>
+  <text x="656" y="318" class="t b">Decisions and state</text>
+  <text x="656" y="338" class="m xs">proposals kept apart from owner decisions</text>
+  <rect x="900" y="294" width="240" height="60" rx="8" class="card"/>
+  <text x="916" y="318" class="t b">Evidence and ledger</text>
+  <text x="916" y="338" class="m xs">verification log · spend ledger</text>
+
+  <path d="M580,275 L620,275" class="ln" marker-start="url(#a)" marker-end="url(#a)"/>
+  <path d="M600,144 L600,168" class="ln" marker-end="url(#a)"/>
+  <text x="608" y="162" class="m xs">decisions recorded</text>
+
+  <!-- Pipeline -->
+  <rect x="40" y="406" width="1120" height="170" rx="12" class="panel"/>
+  <text x="60" y="434" class="t h">PRODUCTION PIPELINE</text>
+  <text x="1140" y="434" class="m xs" text-anchor="end">one timing.json per film drives picture, audio and checks</text>
+
+  <g>
+    <rect x="60" y="452" width="120" height="96" rx="8" class="card"/>
+    <text x="120" y="482" class="t b" text-anchor="middle">Research</text>
+    <text x="120" y="502" class="m xs" text-anchor="middle">creative</text>
+    <text x="120" y="517" class="m xs" text-anchor="middle">direction</text>
+    <text x="120" y="537" class="xs" text-anchor="middle"><tspan fill="#1a7f37">●</tspan></text>
+
+    <rect x="198" y="452" width="120" height="96" rx="8" class="card"/>
+    <text x="258" y="482" class="t b" text-anchor="middle">Script</text>
+    <text x="258" y="502" class="m xs" text-anchor="middle">claim check vs</text>
+    <text x="258" y="517" class="m xs" text-anchor="middle">primary sources</text>
+    <text x="258" y="537" class="xs" text-anchor="middle"><tspan fill="#1a7f37">●</tspan></text>
+
+    <rect x="336" y="452" width="120" height="96" rx="8" class="card"/>
+    <text x="396" y="482" class="t b" text-anchor="middle">Narration</text>
+    <text x="396" y="502" class="m xs" text-anchor="middle">voice master</text>
+    <text x="396" y="517" class="m xs" text-anchor="middle">never sped up</text>
+    <text x="396" y="537" class="xs" text-anchor="middle"><tspan fill="#1a7f37">●</tspan></text>
+
+    <rect x="474" y="452" width="120" height="96" rx="8" class="card"/>
+    <text x="534" y="482" class="t b" text-anchor="middle">Alignment</text>
+    <text x="534" y="502" class="m xs" text-anchor="middle">word onsets</text>
+    <text x="534" y="517" class="m xs" text-anchor="middle">SHA-256 audio</text>
+    <text x="534" y="537" class="xs" text-anchor="middle"><tspan fill="#1a7f37">●</tspan></text>
+
+    <rect x="612" y="452" width="120" height="96" rx="8" class="card"/>
+    <text x="672" y="482" class="t b" text-anchor="middle">Storyboard</text>
+    <text x="672" y="502" class="m xs" text-anchor="middle">events JSON</text>
+    <text x="672" y="517" class="m xs" text-anchor="middle">asset inventory</text>
+    <text x="672" y="537" class="xs" text-anchor="middle"><tspan fill="#1a7f37">●</tspan></text>
+
+    <rect x="750" y="452" width="120" height="96" rx="8" class="acc"/>
+    <text x="810" y="482" class="t b" text-anchor="middle">Assets</text>
+    <text x="810" y="502" class="m xs" text-anchor="middle">images · clips</text>
+    <text x="810" y="517" class="m xs" text-anchor="middle">alpha · masks</text>
+    <text x="810" y="537" class="xs" text-anchor="middle"><tspan fill="#1a7f37">●</tspan></text>
+
+    <rect x="888" y="452" width="120" height="96" rx="8" class="card"/>
+    <text x="948" y="482" class="t b" text-anchor="middle">Render</text>
+    <text x="948" y="502" class="m xs" text-anchor="middle">internal engines</text>
+    <text x="948" y="517" class="m xs" text-anchor="middle">ZANSHIN: Instinct</text>
+    <text x="948" y="537" class="xs" text-anchor="middle"><tspan fill="#1a7f37">●</tspan></text>
+
+    <rect x="1026" y="452" width="116" height="96" rx="8" class="dark"/>
+    <text x="1084" y="482" fill="#ffffff" class="b" text-anchor="middle">Review</text>
+    <text x="1084" y="502" fill="#d0d7de" class="xs" text-anchor="middle">owner final cut</text>
+    <text x="1084" y="517" fill="#d0d7de" class="xs" text-anchor="middle">→ publish</text>
+    <text x="1084" y="537" class="xs" text-anchor="middle"><tspan fill="#1a7f37">●</tspan></text>
+
+    <path d="M180,500 L196,500" class="ln" marker-end="url(#a)"/>
+    <path d="M318,500 L334,500" class="ln" marker-end="url(#a)"/>
+    <path d="M456,500 L472,500" class="ln" marker-end="url(#a)"/>
+    <path d="M594,500 L610,500" class="ln" marker-end="url(#a)"/>
+    <path d="M732,500 L748,500" class="ln" marker-end="url(#a)"/>
+    <path d="M870,500 L886,500" class="ln" marker-end="url(#a)"/>
+    <path d="M1008,500 L1024,500" class="ln" marker-end="url(#a)"/>
+  </g>
+  <path d="M310,370 L310,404" class="ln" marker-end="url(#a)"/>
+  <text x="318" y="392" class="m xs">agents execute stages</text>
+
+  <!-- Verification -->
+  <rect x="40" y="612" width="640" height="210" rx="12" class="panel"/>
+  <text x="60" y="640" class="t h">VERIFICATION GATES</text>
+  <rect x="60" y="656" width="290" height="70" rx="8" class="card"/>
+  <text x="76" y="681" class="t b">Before render <tspan fill="#1a7f37">●</tspan></text>
+  <text x="76" y="701" class="m xs">pacing · readability at 150/160/180 wpm</text>
+  <text x="76" y="716" class="m xs">storyboard consistency (0 errors)</text>
+  <rect x="370" y="656" width="290" height="70" rx="8" class="card"/>
+  <text x="386" y="681" class="t b">After render <tspan fill="#1a7f37">●</tspan></text>
+  <text x="386" y="701" class="m xs">pixel-measured text exposure (matte pass)</text>
+  <text x="386" y="716" class="m xs">contrast ≥ 4.5:1 (<tspan fill="#8c959f">○</tspan> auto-enforce)</text>
+  <rect x="60" y="740" width="600" height="64" rx="8" class="card"/>
+  <text x="76" y="764" class="t b">Bounded fix loop</text>
+  <text x="76" y="784" class="m xs">fail → add time or cut content (never shorten reading time) · max 3 attempts → escalate · evidence logged</text>
+
+  <path d="M948,548 L948,588 L662,588 L662,610" class="ln" marker-end="url(#a)"/>
+  <path d="M640,610 L640,550" class="ln" marker-end="url(#a)" stroke-dasharray="4 4"/>
+  <text x="632" y="596" class="m xs" text-anchor="end">fail → revise timing</text>
+
+  <!-- Provider boundary -->
+  <rect x="720" y="612" width="440" height="210" rx="12" class="panel"/>
+  <text x="740" y="640" class="t h">PROVIDER BOUNDARY</text>
+  <rect x="740" y="656" width="400" height="70" rx="8" class="acc"/>
+  <text x="756" y="681" class="t b">Spend guard <tspan fill="#1a7f37">●</tspan> · budget-capped client <tspan fill="#bf8700">●</tspan></text>
+  <text x="756" y="701" class="m xs">free → pass · paid / unknown → owner confirms · bypass → deny</text>
+  <text x="756" y="716" class="m xs">one budget · one ledger · one paid-job lock · fails closed</text>
+  <rect x="740" y="740" width="400" height="64" rx="8" class="card"/>
+  <text x="756" y="764" class="t b">Providers (swappable)</text>
+  <text x="756" y="784" class="m xs">Magnific · ElevenLabs · Whisper · FFmpeg · Gemini <tspan fill="#bf8700">●</tspan></text>
+
+  <path d="M810,548 L810,654" class="lr" marker-start="url(#r)" marker-end="url(#r)"/>
+  <text x="818" y="604" fill="#b42318" class="xs">agent-run paid calls</text>
+</svg>
